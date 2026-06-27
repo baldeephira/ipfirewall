@@ -1,0 +1,10 @@
+# file: /etc/systemd/system/ipfirewall.timer
+[Unit]
+Description=Run ipfirewall every 3 hours at :23min
+
+[Timer]
+OnCalendar=*-*-* 00/3:23:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

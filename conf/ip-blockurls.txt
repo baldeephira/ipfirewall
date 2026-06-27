@@ -1,0 +1,15 @@
+/.env
+/env.json
+/.git
+/.github
+/config
+/src
+/wp-admin
+/wp-config
+.php
+phpinfo.php
+php-info.php
+info.php
+aws.json
+/sendgrid
+/twilio

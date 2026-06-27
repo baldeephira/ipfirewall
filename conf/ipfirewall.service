@@ -1,0 +1,13 @@
+# file: /etc/systemd/system/ipfirewall.service
+[Unit]
+Description=ipfirewall service
+After=nftables.service
+
+[Service]
+WorkingDirectory=/var/log/nginx
+ExecStart=/var/log/nginx/ipfirewall
+Restart=on-failure
+RestartSec=100s
+
+[Install]
+WantedBy=multi-user.target
